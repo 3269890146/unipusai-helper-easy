@@ -1,0 +1,8 @@
+# 启动脚本必须是 LF，否则 macOS 上会报 bad interpreter: /bin/bash^M
+*.sh text eol=lf
+*.command text eol=lf
+
+# Windows 批处理保持原始 GBK + CRLF 字节流，确保 GitHub Download ZIP 解压直接可双击运行
+*.bat -text
+*.cmd -text
+*.ps1 -text

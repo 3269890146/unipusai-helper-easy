@@ -1,0 +1,31 @@
+# 隐私与账号配置（绝对不要上传到 GitHub！）
+config.json
+config.real.json
+config.test.json
+*.bak
+config-backups/
+
+# 本地自动安装的运行环境与工具（朋友双击脚本会自动生成）
+.venv/
+runtime/
+tools/
+cache/
+.cache/
+.tmp/
+
+# 运行日志与临时体检报告
+logs/
+output/
+体检报告*.txt
+
+# Python 缓存与开发工具目录
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.idea/
+.vscode/
+build/
+dist/
+release/
+AGENTS.md
